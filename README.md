@@ -491,6 +491,7 @@ Tools
 ### Texturing
 
 * :heavy_dollar_sign: [FilterForge](https://www.filterforge.com/) - A plugin for Adobe Photoshop that allows you to build your own filters. 
+* :heavy_dollar_sign: [Hand Painted Texture Baker](https://tanglement.ai/hand-painted-texture-blender/?utm_source=gamedev-resources&utm_medium=directory&utm_campaign=visitors-1229) - Blender add-on that turns flat colour models into textures with painted light, shadows and brush strokes, for single models or a folder. A free edition is available. 
 * :heavy_dollar_sign: [PixPlant](http://www.pixplant.com/) - Smart 3D texturing tool that creates high quality normal, displacement, specular maps and seamless textures from photos. 
 
 
